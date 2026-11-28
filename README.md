@@ -2346,6 +2346,7 @@ Google queries for MySpace
 - [urlebird tiktok viewer](https://urlebird.com/)
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
+- [Savoclip](https://savoclip.com/tiktok-downloader) Save a public TikTok video as MP4 without the watermark, or as MP3; also photo posts. Works in the browser, no account. Same box handles public Instagram Reels and YouTube Shorts.
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
 
 # 4chan 
