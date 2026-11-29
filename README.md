@@ -5434,6 +5434,7 @@ Tactical learn and some firearms knowledge
 - [Armament Research Services (ARES) Podcast](https://rss.com/podcasts/bellingcatstagetalk/1945244/)
 - [Armament Research Services (ARES) Official Site](https://armamentresearch.com/)
 - [smallarmssurvey](https://www.smallarmssurvey.org/databases)
+- [World of Interceptors](https://worldofinterceptors.com/) - sourced reference on air-defence and counter-drone systems, attack drones and missiles
 
 Pro Tips 
 
