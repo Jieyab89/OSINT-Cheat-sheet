@@ -3382,6 +3382,7 @@ Transaction Analysis
 - [ciphertrace](https://ciphertrace.com/)
 - [metasleuth](https://metasleuth.io/)
 - [misttrack](https://misttrack.io/)
+- [ExchangeTrace](https://exchangetrace.com/)
 - [Tatum](https://tatum.io/)
 - [chainalysis](https://www.chainalysis.com/blockchain-intelligence/)
 - [solscan-solana](https://solscan.io/)
