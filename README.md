@@ -6150,6 +6150,7 @@ Guide Journalist
 - [AmIReal](https://seintpl.github.io/AmIReal/)
 - [invid-project](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/)
 - [gptzero](https://gptzero.com/)
+- [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector)
 - [isitai](https://isitai.com/ai-image-detector/)
 - [hivemoderation](https://hivemoderation.com/ai-generated-content-detection)
 - [deepware](https://scanner.deepware.ai/)
