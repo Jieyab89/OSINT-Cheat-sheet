@@ -1452,6 +1452,7 @@ Malware Database Archive
 - [pastebin](https://pastebin.com/)
 - [databreach](https://databreach.com/)
 - [Hudson Rock Cybercrime Intelligence Free Tools](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
+- [Dark Radar Investigation (darkradar.com)](https://investigation.darkradar.com/investigate) Infostealer leak search for domains, emails and usernames, with a free API
 - [dehashed](https://dehashed.com/)
 - [breach house](https://breach.house/all_stealers)
 - [OsintCat](https://www.osintcat.net/) Look up emails, usernames, and phone numbers in breach databases — clean results, no noise
