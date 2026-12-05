@@ -6005,6 +6005,7 @@ Ex Guides:
 - [Photon](https://github.com/s0md3v/Photon) Extract information and scrapping on site and url 
 - [twifork (twikit) - Twitter scrapper](https://github.com/PawiX25/twifork)
 - [TikTokApi](https://pypi.org/project/TikTokApi/)
+- [Autom](https://www.autom.dev) Search data from Google, Bing, Brave, Yahoo, DuckDuckGo and Baidu as JSON through one SERP API. 1,000 free requests at sign-up, no card required
 
 # OSINT IRC Chat
 
