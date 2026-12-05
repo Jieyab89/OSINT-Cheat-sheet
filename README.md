@@ -6005,6 +6005,7 @@ Ex Guides:
 - [Photon](https://github.com/s0md3v/Photon) Extract information and scrapping on site and url 
 - [twifork (twikit) - Twitter scrapper](https://github.com/PawiX25/twifork)
 - [TikTokApi](https://pypi.org/project/TikTokApi/)
+- [Piloterr](https://www.piloterr.com) Web scraping API: extract JSON, Markdown or custom fields from any page, with a headless browser for JavaScript sites, anti-bot bypass and proxy rotation, plus ready-made endpoints for sites such as Google, Amazon, Indeed and Walmart. 500 free credits at sign-up, no card required
 
 # OSINT IRC Chat
 
