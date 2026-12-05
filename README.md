@@ -2130,6 +2130,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 
 - [threads](https://www.threads.com/)
 - [Reverse-engineering Instagram's - Checking endpoint API](https://github.com/m1guelpf/threads-re)
+- [Threads API](https://rapidapi.com/apiwren-apiwren-default/api/threads-api-profiles-posts-replies-search) Unofficial REST API for public Threads profiles, user posts and replies, post details and media links, and search for posts, users and tags (free plan of 300 requests a month)
 
 # Microsoft OneDrive 
 
