@@ -2511,6 +2511,7 @@ Google queries for MySpace
 - [Googl earth pro](https://earth.google.com/web)
 - [Wayback Twitter](https://waybacktweets.streamlit.app/)
 - [OBS](https://obsproject.com/)
+- [PixLasso](https://pixlasso.com/) Chrome and Edge extension that saves every image on a page, or on all open tabs, as full-size originals in one ZIP
 
 # OSINT Online Tool
 
