@@ -827,6 +827,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [Hybrid Analysis](https://www.hybrid-analysis.com/)
 - [VMRay Sandbox](https://www.vmray.com/)
 - [locabrowser sandbox](https://www.locabrowser.com/)
+- [BrowserBox](https://browserbox.io/go/int-osint-cheat-sheet?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) with Tor routing, DLP controls, and flipbook session recording.
 - [Fillter Bypass](https://www.filterbypass.me/id)
 - [Abuse IP DB](https://www.abuseipdb.com/)
 - [Check-The-Sum](https://check-the-sum.fr/)
