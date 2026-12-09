@@ -2162,6 +2162,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [Better Reddit Search](https://betterredditsearch.web.app/)
 - [undelete Unddit Reddit search and viewer](https://undelete.pullpush.io/)
 - [undelete Unddit Reddit search and viewer - Github code](https://github.com/gurnec/removeddit)
+- [Permafind](https://permafind.com/) Read public Reddit posts, comments and profiles with deleted and removed items labeled, plus user and subreddit search by date. Free, no account
 - [Xquik](https://xquik.com/) 
 
 # Youtube 
