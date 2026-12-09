@@ -2883,6 +2883,7 @@ Scribd downloader
 - [rumble](https://rumble.com/)
 - [unlistedvideos](https://unlistedvideos.com/)
 - [huggingface scene Edit Detection](https://huggingface.co/spaces/fffiloni/scene-edit-detection)
+- [Max Intel Video Person Tracker](https://maxintel.org/video-person-tracker.html)
 
 # Geospatial Research and Mapping Tools
 
