@@ -5868,6 +5868,7 @@ Terrorism & Radical
 - [imagehunter](https://imagehunter.apollomapping.com/)
 - [earthkit](https://earthkit.app/satellite)
 - [arcgis](https://www.arcgis.com/apps/View/index.html)
+- [Historic Aerial View](https://historicaerialview.com/) free viewer to compare historic aerial photos and old satellite imagery by year
 - [evdc ESA Orbit](https://evdc.esa.int/orbit/)
 - [skytruth](https://cerulean.skytruth.org/)
 - [Alert skytruth](https://monitor.skytruth.org/)
