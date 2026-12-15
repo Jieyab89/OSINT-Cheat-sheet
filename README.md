@@ -6,7 +6,7 @@ Contains a list of OSINT tools, OSINT tips, datasets, Maltego transform and othe
 
 # Tips & Trick Safe Guide Using Resources 
 
-Please take a notes. Due to the large number of supply chain attacks, refer to OWASP TOP 10 2025  also the TA campaign like fake captcha, injected script, obfuscate script and other. My advice is to use a sandbox machine that does not contain your personal data and office. With the rise of malware stealers, crypto miners, and other threats, to reduce this risk, you can use fake accounts on social media, email, phone numbers, and your sandbox machine, as well as turn on your AV (Anti Virus) and firewall. For malicious activiy also untracked resouces Jieyab will remove it 
+Please take a notes. Due to the large number of supply chain attacks, refer to OWASP TOP 10 2025  also the TA campaign like fake captcha, injected script, obfuscate script and other. My advice is to use a sandbox machine that does not contain your personal data and office. With the rise of malware stealers, crypto miners, and other threats, to reduce this risk, you can use fake accounts on social media, email, phone numbers, and your sandbox machine, as well as turn on your AV (Anti Virus) and firewall. For malicious activiy also untracked resources Jieyab will remove it 
 
 Tips: 
 
@@ -14,7 +14,7 @@ Tips:
 - User your fake account or temp email, phone and other. You can bypass using temp email Gmail also dnmx email
 - Use virtual machine, fake host or docker machine, or cloud machine try on your vps 
 - Use private network e.g vpn, tor, p2p 
-- Read ToS the resouces 
+- Read ToS the resources 
 - Enable your firewall, AV and IDS on your host or machine
 - Strict your browser with the privacy extension disable js, ads and more
 - Dont upload your private files make sure you have clean personal file in folder
@@ -23,7 +23,7 @@ Tips:
 - Beware about attachments such as docx, xlsm or macro documents (Check macros don't immediately press enable, check properties file to do strict mode)
 - Beware about malicious script like programm lang always check will you run it e.g review, code and community usage (like plugin, library, github source code, extension browser, extension code editor or other things) beware with code with obfuscate (dont trust it)
 - Do a active on each platform example like post, follow, following to avoid bot account detection or blocked by user (target) presistence your OPSEC
-- If tools are paid try on with demo trial version with sock (fake) account, many on this resouces there is a paid so i suggest to try demo first. If there is a payment such as using crypto, try to track the transaction using Arkham or similar. If it is non-crypto, make sure there is a clear contact us, support, and email. Do not rush to pay. If you want to pay and are forced to, find the cheapest version and pay using a virtual account or third-party service to make the transaction  
+- If tools are paid try on with demo trial version with sock (fake) account, many on this resources there is a paid so i suggest to try demo first. If there is a payment such as using crypto, try to track the transaction using Arkham or similar. If it is non-crypto, make sure there is a clear contact us, support, and email. Do not rush to pay. If you want to pay and are forced to, find the cheapest version and pay using a virtual account or third-party service to make the transaction  
 
 # See Jieyab Wiki pages 
 
@@ -33,7 +33,7 @@ Contains information about OSINT tips, OSINT branches and knowledge about intell
 
 # See Jieyab Gitbook  
 
-Contains information about OSINT tips, write up usage resouces, use case, my research also other Intelligence base
+Contains information about OSINT tips, write up usage resources, use case, my research also other Intelligence base
 
 Info 
 
@@ -716,7 +716,7 @@ https[:]//www[.]google[.]com/search?q=cache:<url of interest>
 
 # Analysing URLs
 
-There is a resouces to investigae malicious link and bypass url shortlink 
+There are resources to investigate malicious link and bypass url shortlink 
 
 - [GAU getallurls](https://github.com/lc/gau)
 - [trendmicro](https://global.sitesafety.trendmicro.com/)
@@ -2814,7 +2814,7 @@ Scribd downloader
 - [photoshop](https://www.adobe.com/id_en/products/photoshop.html)
 - [Remove Background](https://theinpaint.com/)
 - [Depix -  to recover plaintext from pixelized screenshots](https://github.com/spipm/Depixelization_poc)
-- [smartdeblur](http://smartdeblur.net/) Install on your VM not main enviroment
+- [smartdeblur](http://smartdeblur.net/) Install on your VM not main environment
 
 # Stock Images
 
@@ -3905,7 +3905,7 @@ Browser Sandbox
 - [hunch ly](https://www.hunch.ly/darkweb-osint/)
 - [darknetstats](https://www.darknetstats.com/)
 - [darknetlive](https://darknetlive.com/)
-- [Deepweb more resouces](http://whitepapers.virtualprivatelibrary.net/DeepWeb.pdf)
+- [Deepweb more resources](http://whitepapers.virtualprivatelibrary.net/DeepWeb.pdf)
 - [TOR map](https://tormap.org/)
 - [Read Darkweb](https://github.com/0xSojalSec/read-dark-web)
 - [deepweblinks](https://deepweblinks.net/)
@@ -4526,7 +4526,7 @@ Public Transport
 - [ferrytracker](https://www.ferrytracker.net/)
 - [marinetraffic.org](https://www.marinetraffic.org/)
 - [cruisingearth](https://www.cruisingearth.com/)
-- [sealight resouces and database](https://www.sealight.live/resources)
+- [sealight resources and database](https://www.sealight.live/resources)
 - [theshippingdatabase](https://theshippingdatabase.com/)
 - [shiptracker](https://shiptracker.live/)
 - [marinetraffic.com](https://www.marinetraffic.com/)
@@ -4767,7 +4767,7 @@ Secure Email Gateway (SEG) for phishing email header (escape detection)
 - [dwisiswant0 Nuceli Template Dir](https://github.com/dwisiswant0/nuclei-templates-dir) Awesome list and easy for search nuclei templates 
 - [dwisiswant0 CF-CHECK](https://github.com/dwisiswant0/cf-check/releases) CloudFlare Checker written in Go
 - [HTTP Docs](https://devdoc.net/web/developer.mozilla.org/en-US/docs/HTTP.1.html) Awesome guides protocol for transmitting hypermedia documents for pentester and developer
-- [Devoper Mozila](https://developer.mozilla.org/en-US/) Awesome resouces guides protocol for transmitting hypermedia documents for pentester and developer
+- [Developer Mozilla](https://developer.mozilla.org/en-US/) Awesome resources guides protocol for transmitting hypermedia documents for pentester and developer
 - [List Red Team Tool Cheat Sheet](https://highon.coffee/blog/) List cheat sheet for red team tools 
 - [Red Team Notes](https://notes.benheater.com/) Good notes for red team  
 - [OSCP NOTES](https://github.com/0xsyr0/OSCP) Awesome OSCP notes cheat sheet for your labs and exam or CTF
@@ -4858,7 +4858,7 @@ Noxer is a powerful Python script designed for automating Android penetration te
 - [Amazon cloud search google cse](https://cse.google.com/cse?cx=005797772976587943970:g-6ohngosio#gsc.tab=0&gsc.sort=)
 - [Amazon cloud search google cse 2](https://cse.google.com/cse?cx=018215287813575168593:c17elzg384a#gsc.tab=0&gsc.q=amikom&gsc.sort=)
 - [Post Leak](https://github.com/cosad3s/postleaks) Search for sensitive data in Postman public library
-- [cyscan](https://cyscan.io/) A url web scanner to enumerate resouces and gather some information 
+- [cyscan](https://cyscan.io/) A url web scanner to enumerate resources and gather some information 
 - [investigator](https://abhijithb200.github.io/investigator/) A dork command list to gather information like leak password and other things 
 - [attackerkb](https://attackerkb.com/activity-feed) Search about exploit guide and payload 
 - [Kernel-PWN](https://github.com/Low-LevelDev-ID/kernel-pwn/tree/main) A cool stuff to learn about kernel exploit from basic - hard
@@ -4880,7 +4880,7 @@ Noxer is a powerful Python script designed for automating Android penetration te
 - [CloakQuest3r](https://github.com/spyboy-productions/CloakQuest3r) Uncover the true IP address of websites safeguarded by Cloudflare & Others
 - [Frida-Script-Runner](https://github.com/z3n70/Frida-Script-Runner) Frida Script Runner is a versatile web-based tool designed for Android and iOS penetration testing purposes.
 - [plaguards](https://github.com/Bread-Yolk/plaguards) Open Source PowerShell Deobfuscation and IOC Detection Engine for Blue Teams
-- [postman](https://www.postman.com/explore/collections) Search leak public api, finding key and other enviroment 
+- [postman](https://www.postman.com/explore/collections) Search leak public api, finding key and other environment 
 - [github search](https://github.com/search/advanced) Search public repo to find cred leak, api leak, source code and other things 
 - [Web Leaked Credentials](https://github.com/h4x0r-dz/Leaked-Credentials/) Find and enumerate key and other on web assets with regex
 - [OSINT SH](https://osint.sh/buckets/) Find public bucket on AWS S3 and Azure  by keyword
@@ -5941,7 +5941,7 @@ Terrorism & Radical
 
 *TIPS 
 
-Understand every characteristic of satellites like, thermal satellites, enterprise satellites, live satellites. Each satellite has its own characteristics and there are some that are paid and produce good and fast resouces. And understand their uses, such as thermal satellites
+Understand every characteristic of satellites like, thermal satellites, enterprise satellites, live satellites. Each satellite has its own characteristics and there are some that are paid and produce good and fast resources. And understand their uses, such as thermal satellites
 
 - Forest Fire Monitoring: Thermal satellites can detect heat from forest fires and monitor the extent and intensity of the fire.
 - Agriculture: Used to measure soil moisture and crop temperature to monitor agricultural conditions.
