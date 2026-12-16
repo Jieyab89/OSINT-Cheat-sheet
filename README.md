@@ -1313,6 +1313,7 @@ Example
 
 - [Wiki Leaks](https://wikileaks.org/)
 - [Wayback Twitter](https://waybacktweets.streamlit.app/)
+- [Deleted Tweets Finder](https://deletedtweetsfinder.com/wayback-machine-twitter) - Multi-hostname Wayback Machine CDX lookup (`twitter.com` / `x.com` / `mobile.twitter.com`) with live X status checks, 64-bit Snowflake UTC decoding, free public-handle pre-scan, and 1 free single-URL recovery/day (no X login)
 - [thebarchive](https://thebarchive.com/_/articles/faq/)
 - [nationalarchives](https://www.nationalarchives.gov.uk/)
 - [DMCA Lumen DB](https://lumendatabase.org/)
