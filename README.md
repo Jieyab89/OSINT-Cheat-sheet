@@ -3357,6 +3357,7 @@ Desktop NET debugger and assembly editor
 - [geckoterminal](https://www.geckoterminal.com/)
 - [dexscreener](https://dexscreener.com/)
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
+- [DexTrading smart money](https://dextrading.com/top-traders) Live map of the tokens proven wallets buy now on Solana, Ethereum and BNB Chain, and the top traders by recent profit
 
 Transaction Analysis
 
