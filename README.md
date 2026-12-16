@@ -3348,6 +3348,7 @@ Desktop NET debugger and assembly editor
 - [breadcrumbs](https://www.breadcrumbs.app/)
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
 - [Iris](https://iriscan.app/) Wallet, token and transaction investigation: who funded a wallet, its counterparties and where its money went, with a cited source for each label and tracing through privacy pools, bridges and instant swaps (Solana, EVM chains, Bitcoin, Tron)
+- [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) Read-only MCP server for AI agents that returns Solana token risk for a ticker or mint: price, liquidity, mint and freeze authority, top-holder share and the RugCheck score
 
 # Crypto Market & Analysis  
 
