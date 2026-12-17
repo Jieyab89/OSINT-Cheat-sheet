@@ -6351,6 +6351,8 @@ This is for you searching software and searching alternative software
 - [Barcodepedia](https://barcodepedia.com/) Look up a decoded EAN/UPC/GTIN number: product, brand owner, licensee and GS1 registrant, every fact cited. Free, no account
 - [barcodespider](https://www.barcodespider.com/) Global UPC & Barcode Product Lookup
 - [barcode-list.com](https://barcode-list.com/) Database of barcodes and their conformity of goods
+- [QR Code AI Barcode Scanner](https://qrcode-ai.com/en-US/barcode-scanner) Read a barcode from a photo or a camera and get its value and format. Decoded locally in the browser, no account
+- [QR Code AI Scanner](https://qrcode-ai.com/en-US/qr-code-scanner) Read a QR code from a photo, a screenshot or a camera. Decoded locally in the browser, no account
 
 # MASINT 
 
