@@ -2125,6 +2125,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [instasploit](https://gitlab.com/anezatra-katedram/instasploit)
 - [IGDetective](https://www.igdetective.com) Track public Instagram accounts without login — recent follows/unfollows in chronological order, top interactions, and anonymous story viewing
 - [IGDataHub](https://igdatahub.com/creators/) Free report pages and side-by-side compare for tracked public Instagram accounts: follower history chart, engagement rate, top posts and hashtags, no login. Looking up any other public profile (followers, following, latest post) asks for an email first
+- [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) Followers, following, bio, bio links and verified status of a public profile from a username or link, no login or account
 
 # Threads
 
@@ -2191,6 +2192,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [ytlarge](https://ytlarge.com/)
 - [youtube-lookup vidio](https://youtube-lookup.vercel.app/)
 - [MonetizationKit](https://monetizationkit.com/) Check if a YouTube channel is in the Partner Program from public signals (Join button, merch shelf, ads on recent videos, subscriber tier), each shown next to the verdict. Free, no account
+- [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) Top comments of a video with author, date, likes and reply count from a video link, no account
 
 # Mastodon 
 
@@ -2347,6 +2349,7 @@ Google queries for MySpace
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
+- [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) Followers, following, total likes, video count and bio of a public profile from a username or link, no login or account
 
 # 4chan 
 
