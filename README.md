@@ -736,6 +736,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [Check Phish](https://checkphish.ai/)
 - [Radar By Cloudflare](https://radar.cloudflare.com/)
 - [Is it Phishing](https://isitphishing.org/)
+- [Scanify](https://scanify.to/)
 - [dnstwist](https://dnstwist.it/)
 - [Kaspersky](https://opentip.kaspersky.com/)
 - [PolySwarm](https://polyswarm.network/)
