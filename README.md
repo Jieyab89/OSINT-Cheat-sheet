@@ -923,6 +923,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [threatlocker](https://www.threatlocker.com/)
 - [Orca AI Incident Archive](https://www.orcarouter.ai/incident-archive) Search and filter real-world AI agent security events (incidents, vulnerabilities, research, policy) by type, severity and confirmed harm, free and no account. Open data on GitHub: Continuum-AI-Corp/Orca-AI-Incident-Archive
 - [ICHI — Internet Cyber Health Index](https://ichi.global/) — Free, source-transparent daily barometer of internet cyber health; aggregates 28 public threat intel feeds (CISA KEV, EPSS, ransomware trackers, C2 infrastructure, DShield) into a composite hourly score. Outside-in directional signal, not an org-specific risk score.
+- [Donut Browser](https://donutbrowser.com/) Open source anti-detect browser (AGPL-3.0) for macOS, Windows and Linux. Each profile has its own fingerprint, cookies and proxy or VPN, so sock puppet accounts stay apart. No account, no telemetry, profiles stay on your disk.
 
 # OSINT Browser Sandbox 
 
