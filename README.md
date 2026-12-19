@@ -2347,6 +2347,7 @@ Google queries for MySpace
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
+- [DataForTok](https://datafortok.com/) TikTok data API and MCP server for AI agents: public TikTok profiles and videos as JSON, no TikTok login, pay per result.
 
 # 4chan 
 
