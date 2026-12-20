@@ -2125,6 +2125,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [instasploit](https://gitlab.com/anezatra-katedram/instasploit)
 - [IGDetective](https://www.igdetective.com) Track public Instagram accounts without login — recent follows/unfollows in chronological order, top interactions, and anonymous story viewing
 - [IGDataHub](https://igdatahub.com/creators/) Free report pages and side-by-side compare for tracked public Instagram accounts: follower history chart, engagement rate, top posts and hashtags, no login. Looking up any other public profile (followers, following, latest post) asks for an email first
+- [StoriesOwl](https://storiesowl.com/en/instagram-stories) View public Instagram stories and highlights by username without login
 
 # Threads
 
@@ -2347,6 +2348,7 @@ Google queries for MySpace
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
+- [StoriesOwl](https://storiesowl.com/en/tiktok-stories) View public TikTok stories by username without login
 
 # 4chan 
 
@@ -2603,6 +2605,7 @@ Search channel, username, bot and anymore
 - [TGScope Channel Creation Date](https://tgscope.io/tools/telegram-channel-creation-date) - Web tool that tells when a Telegram channel or supergroup was created from its username, t.me link or numeric ID
 - [TGScope Channel Audit](https://tgscope.io/tools/telegram-channel-audit) - Shows what share of a Telegram channel's subscribers actually view its posts and how it compares with similar channels, flagging ghost audiences
 - [TGScope Channel Network Checker](https://tgscope.io/tools/telegram-channel-network) - Shows which other Telegram channels list the same ad contact as a given channel, revealing networks run or sold by one owner or agency
+- [StoriesOwl](https://storiesowl.com/en/telegram-stories) View public Telegram user stories and story albums by username without a Telegram account
 
 Telegram Tips 
 
