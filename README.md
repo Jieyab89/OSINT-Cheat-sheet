@@ -3356,6 +3356,7 @@ Desktop NET debugger and assembly editor
 - [binance](https://www.binance.com/en/markets)
 - [geckoterminal](https://www.geckoterminal.com/)
 - [dexscreener](https://dexscreener.com/)
+- [Bitpont Earn](https://www.bitpont.com/earn/explore/) Compare reported base yields, incentives and pool sizes across DeFi markets.
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
 
 Transaction Analysis
