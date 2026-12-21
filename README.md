@@ -3348,6 +3348,7 @@ Desktop NET debugger and assembly editor
 - [breadcrumbs](https://www.breadcrumbs.app/)
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
 - [Iris](https://iriscan.app/) Wallet, token and transaction investigation: who funded a wallet, its counterparties and where its money went, with a cited source for each label and tracing through privacy pools, bridges and instant swaps (Solana, EVM chains, Bitcoin, Tron)
+- [Blocklattice Explorer](https://blocklattice.io/) Nano (XNO) block explorer: account and block lookup, receivable transactions, representatives, and labels for known accounts
 
 # Crypto Market & Analysis  
 
