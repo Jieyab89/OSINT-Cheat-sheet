@@ -6314,6 +6314,7 @@ This is list data broker, you can search or delete form data broker list on here
 - [glamrock data-brokers](https://github.com/glamrock/data-brokers)
 - [privacyrights](https://privacyrights.org/data-brokers)
 - [simpleoptout](https://github.com/troy/simpleoptout)
+- [f*ck Data Brokers](https://databrokers.dev/) Free, MIT-licensed local Python tool that prepares deletion and opt-out requests from public US state registry records. It does not search for listings or prove removal; review every recipient and field before sending.
 - [spokeo](https://www.spokeo.com/)
 - [whitepages](https://www.whitepages.com/)
 - [beenverified](https://www.beenverified.com/)
