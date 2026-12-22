@@ -2346,6 +2346,7 @@ Google queries for MySpace
 - [urlebird tiktok viewer](https://urlebird.com/)
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
+- [TikTokVDL](https://tiktokvdl.com/) Browser-based tool for archiving public TikTok `/video/` MP4 clips and `/photo/` slideshows without login or extensions.
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
 
 # 4chan 
