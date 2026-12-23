@@ -306,6 +306,7 @@ Automated tool by David Bombal
 - [worldpopulationreview dataset information POI and other around world](https://worldpopulationreview.com/)
 - [zenodo all collection datasset](https://zenodo.org/)
 - [deepdarkCTI many information dataset for hunting cyber threat](https://github.com/fastfire/deepdarkCTI)
+- [Global Immigration Index](https://github.com/runwhere-org/global-immigration-index) Open CC-BY-4.0 datasets (CSV/JSON/ICS) of 22-country statutory work-visa salary thresholds, 32-country PR/citizenship baselines, 2026–2029 policy effective calendar, and 297 official government agencies
 
 # Forums & Sites
 
