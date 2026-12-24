@@ -3091,6 +3091,7 @@ Scribd downloader
 - [whatiswhere like osm](https://www.whatiswhere.com/)
 - [Kamerka](https://github.com/woj-ciech/Kamerka-GUI)
 - [numbeo cost of living database arround world](https://www.numbeo.com/cost-of-living/)
+- [CountyMapFinder](https://countymapfinder.com/) Free offline US county, 5-digit FIPS, and multi-county ZIP code lookup tool using 2024 US Census boundaries
 
 Conveter tool 
 
