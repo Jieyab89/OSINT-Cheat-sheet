@@ -2357,6 +2357,7 @@ Google queries for MySpace
 - [Savoclip](https://savoclip.com/tiktok-downloader) Save a public TikTok video as MP4 without the watermark, or as MP3; also photo posts. Works in the browser, no account. Same box handles public Instagram Reels and YouTube Shorts.
 - [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) Followers, following, total likes, video count and bio of a public profile from a username or link, no login or account
 - [TikTokVDL - Downloader](https://tiktokvdl.com/) Browser-based tool for archiving public TikTok `/video/` MP4 clips and `/photo/` slideshows without login or extensions
+- [DataForTok](https://datafortok.com/) TikTok data API and MCP server for AI agents: public TikTok profiles and videos as JSON, no TikTok login, pay per result.
  
 # 4chan 
 
