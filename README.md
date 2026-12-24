@@ -737,6 +737,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [Radar By Cloudflare](https://radar.cloudflare.com/)
 - [Is it Phishing](https://isitphishing.org/)
 - [dnstwist](https://dnstwist.it/)
+- [OpenBait Typosquat Check](https://openbait.com/tools/typosquat-check) Find registered typosquatting and lookalike domains of a brand and see which are live. Free, no signup
 - [Kaspersky](https://opentip.kaspersky.com/)
 - [PolySwarm](https://polyswarm.network/)
 - [Threat Miner](https://www.threatminer.org/)
@@ -1145,6 +1146,7 @@ You can find the file hash or other threat indicator
 - [Google threat intelligence ](https://cloud.google.com/security/products/threat-intelligence#threat-intelligence-and-advanced-hunting)
 - [DomScan](https://domscan.net/tools/security) Domain intelligence for DNS, WHOIS/RDAP, TLS, subdomains, reputation, redirects, and typosquatting
 - [threatlocker](https://www.threatlocker.com/)
+- [Max Intel IOC Extractor - pull IPs, domains, URLs, hashes and CVEs out of a report, refang them and export STIX 2.1](https://maxintel.org/ioc-extractor.html)
 
 # Automation Dorking 
 
@@ -2346,6 +2348,7 @@ Google queries for MySpace
 - [urlebird tiktok viewer](https://urlebird.com/)
 - [tikface TikTok Viewer](https://www.tikface.com/)
 - [snaptik tiktok downloader](https://snaptik.app/en2)
+- [Unduhku TikTok downloader](https://unduhku.com/) Free Indonesian browser downloader for public TikTok MP4 videos without watermark, photo slideshows, and original M4A audio.
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
 
 # 4chan 
@@ -2715,6 +2718,7 @@ Scribd downloader
 - [Search4face](https://search4faces.com/en/)
 - [Vkfacewatch](https://vk.watch/)
 - [Facecheck](https://facecheck.id/)
+- [Face2social](https://face2social.com/) - face search over public Instagram, Facebook, TikTok and X profile photos; social profiles only, not the open web. Free results preview without sign-up. US only.
 - [Findmyclone](https://www.findmyclone.com/)
 - [Face++](https://www.faceplusplus.com/)
 - [AWS-Recon](https://aws.amazon.com/rekognition/)
@@ -2786,6 +2790,7 @@ Scribd downloader
 - [ImgOps](https://imgops.com/)
 - [Telegram Face Match Bot](https://t.me/facematch_bot)
 - [picarta](https://picarta.ai/)
+- [WhereMatch](https://wherematch.com/)
 - [ID KTP OCR](https://github.com/fauzantaqiyuddin/fastapi-ocr-ktp)
 - [Python exif extractor](https://github.com/davidbombal/red-python-scripts/blob/main/exif.py)
 - [exterro](https://www.exterro.com/digital-forensics-software/ftk-imager)
@@ -3083,6 +3088,7 @@ Scribd downloader
 - [GeoSentinel](https://github.com/h9zdev/GeoSentinel)
 - [irwatch](https://irwatch.org/)
 - [monitor the situation live world news map](https://monitor-the-situation.com/)
+- [WARNPOINT live war map and global conflict tracker](https://warnpoint.com/map)
 - [saucenao](https://saucenao.com/)
 - [whatiswhere like osm](https://www.whatiswhere.com/)
 - [Kamerka](https://github.com/woj-ciech/Kamerka-GUI)
@@ -3348,6 +3354,7 @@ Desktop NET debugger and assembly editor
 - [breadcrumbs](https://www.breadcrumbs.app/)
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
 - [Iris](https://iriscan.app/) Wallet, token and transaction investigation: who funded a wallet, its counterparties and where its money went, with a cited source for each label and tracing through privacy pools, bridges and instant swaps (Solana, EVM chains, Bitcoin, Tron)
+- [XMRList AML Check](https://xmrlist.com/tools/aml-check) Free first-pass screening of addresses and transactions against OFAC sanctions, USDT/USDC issuer freezes and known ransomware addresses, with one-hop exposure (limited darknet market/mixer coverage), no account needed
 - [Blocklattice Explorer](https://blocklattice.io/) Nano (XNO) block explorer: account and block lookup, receivable transactions, representatives, and labels for known accounts
 
 # Crypto Market & Analysis  
@@ -5283,6 +5290,7 @@ Detect a fake network, asn, ip geo, mobile carrier, whois ip, network traffic an
 - [IP2Whois - whois information lookup](https://www.ip2whois.com/)
 - [ipwhois](https://ipwhois.io/)
 - [netlas](https://app.netlas.io/host/)
+- [IPGeolocation.io](https://ipgeolocation.io/) IP lookup: geolocation, ASN, company, time zone, VPN, proxy, Tor and bot detection with a threat score, and abuse contact. Free web lookup without an account; free API tier of 1,000 credits a day (security and abuse data on paid API plans)
 
 # Medical OSINT 
 
@@ -6151,6 +6159,7 @@ Guide Journalist
 - [AmIReal](https://seintpl.github.io/AmIReal/)
 - [invid-project](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/)
 - [gptzero](https://gptzero.com/)
+- [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector)
 - [isitai](https://isitai.com/ai-image-detector/)
 - [hivemoderation](https://hivemoderation.com/ai-generated-content-detection)
 - [deepware](https://scanner.deepware.ai/)
