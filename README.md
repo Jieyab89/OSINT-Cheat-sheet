@@ -1961,6 +1961,7 @@ or you can use dork for spesific example
 
 - [fansmetrics](https://fansmetrics.com/)
 - [onlysearch](https://onlysearch.co/)
+- [The Only Searcher](https://www.theonlysearcher.com/) - Independent OnlyFans creator search engine and directory
 - [onlyfinder](https://onlyfinder.com/)
 - [onlyfans search](https://hubite.com/en/onlyfans-search/)
 - [fansearch](https://www.fansearch.com/)
