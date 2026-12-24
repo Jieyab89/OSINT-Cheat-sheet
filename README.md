@@ -2351,7 +2351,8 @@ Google queries for MySpace
 - [snaptik tiktok downloader](https://snaptik.app/en2)
 - [Unduhku TikTok downloader](https://unduhku.com/) Free Indonesian browser downloader for public TikTok MP4 videos without watermark, photo slideshows, and original M4A audio.
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
-
+- [Savoclip](https://savoclip.com/tiktok-downloader) Save a public TikTok video as MP4 without the watermark, or as MP3; also photo posts. Works in the browser, no account. Same box handles public Instagram Reels and YouTube Shorts.
+  
 # 4chan 
 
 - [4chan](https://4chan.org/)
@@ -6615,7 +6616,8 @@ All of the items listed above are just the surface level. For further research, 
 - [turboscribe - YT Tools and downloander and conveter](https://turboscribe.ai/)
 - [telegra.ph](https://telegra.ph/) You can use dork for search data
 - [List of interesting and active OSINT researchers/bloggers](https://github.com/ubikron/OSINT-People)
-
+- [Savoclip](https://savoclip.com/tiktok-downloader) Save a public TikTok video as MP4 without the watermark, or as MP3; also photo posts. Works in the browser, no account. Same box handles public Instagram Reels and YouTube Shorts.
+  
 List available data source OSINT for other country 
 
 - [OSINT of Israel](https://unishka.substack.com/p/osint-of-israel)
