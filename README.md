@@ -3354,6 +3354,7 @@ Desktop NET debugger and assembly editor
 - [breadcrumbs](https://www.breadcrumbs.app/)
 - [cryptoscamdb crypto scam](https://cryptoscamdb.org/)
 - [Iris](https://iriscan.app/) Wallet, token and transaction investigation: who funded a wallet, its counterparties and where its money went, with a cited source for each label and tracing through privacy pools, bridges and instant swaps (Solana, EVM chains, Bitcoin, Tron)
+- [XMRList AML Check](https://xmrlist.com/tools/aml-check) Free first-pass screening of addresses and transactions against OFAC sanctions, USDT/USDC issuer freezes and known ransomware addresses, with one-hop exposure (limited darknet market/mixer coverage), no account needed
 
 # Crypto Market & Analysis  
 
