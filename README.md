@@ -5526,7 +5526,8 @@ Resources and collection for your make tool OSINT
 - [API LeakRadar](https://api.leakradar.io/docs)
 - [jojapi like rapid api](https://jojapi.com/)
 - [NetAPI](https://netapi.com/help/api/) Domain lists per TLD with DNS, IP and WHOIS data, newly registered domains, free compromised domain and IP feeds and a free Top 1M websites list; JSON API and MCP server
-
+- [ScrapingRabbit - Scrapper API](https://scrapingrabbit.com/free-tools/instagram-profile-viewer)
+  
 # Data Visualization
 
 - [Maltego](https://www.maltego.com/)
@@ -6249,6 +6250,7 @@ Website
 - [DMCA Lumen DB](https://lumendatabase.org/)
 - [siteprice](https://www.siteprice.org/)
 - [similartech](https://similartech.com/)
+- [ScrapingRabbit - Similar Site API](https://scrapingrabbit.com/free-tools/instagram-profile-viewer)
 
 Company 
 
