@@ -4202,6 +4202,7 @@ Guide for Surveillance
 - [blacklistseller TH](https://blacklistseller.com/)
 - [nemesis ID](https://nemesis.assai.id/)
 - [IPASIS](https://ipasis.com/) Real-time bot detection and fraud prevention API. Returns risk score (0-100), VPN/proxy/Tor/residential proxy flags, IP reputation, email validation (disposable/free/domain age), and fraud signals — all from a single API call with IP + email input. Sub-20ms response. Free tier: 100 req/day
+- [Trustgate](https://trustgate.live/tools) Free no-signup checkers for IP (proxy, VPN, Tor, 0-100 fraud score), email, phone number, carrier, domain age and MX records. The API has a free plan
 
 # Content Removal & Strict Media Content
 
