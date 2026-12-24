@@ -706,6 +706,7 @@ Notes this is for surface web or clearnet site
 - [Pentest Tools](https://pentest-tools.com/)
 - [ScanTower](https://scantower.io/)
 - [ImmuniWeb - Email Security Test](https://www.immuniweb.com/email/)
+- [CaptureKit](https://www.capturekit.dev) Screenshot API: capture a URL as PNG, JPEG, WebP or PDF (full page, single CSS selector, 17+ device presets, cookie banner and ad blocking) and extract its metadata, links, HTML or Markdown to document a web page. 100 free credits, no card required
 *Tips web cache 
 
 Use this if google cache was gone (no index sites)
