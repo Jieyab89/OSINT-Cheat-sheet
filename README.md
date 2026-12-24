@@ -2656,6 +2656,7 @@ Telegram tips. Change the hash value, username, phone number on the endpoint or 
 - [pdfyes](http://pdfyes.com/)
 - [Web Archive](https://web.archive.org/)
 - [documentcloud](https://www.documentcloud.org/)
+- [The Octopus Files](https://mcp.theoctopusfiles.com/preview) Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases) with source PDF and page for every hit, no sign-up
 - [meawfy - mega.nz search engine](https://meawfy.com/)
 - [telegra.ph](https://telegra.ph/) You can use dork for search data
 - [mega](https://mega.io/)
