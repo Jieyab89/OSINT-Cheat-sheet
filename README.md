@@ -2356,7 +2356,6 @@ Google queries for MySpace
 - [CrotDalam - Collection & Reconnaissance Of TikTok — Discovery, Analysis, Logging, And Monitoring](https://github.com/Masriyan/CrotDalam)
 - [Savoclip](https://savoclip.com/tiktok-downloader) Save a public TikTok video as MP4 without the watermark, or as MP3; also photo posts. Works in the browser, no account. Same box handles public Instagram Reels and YouTube Shorts.
 - [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) Followers, following, total likes, video count and bio of a public profile from a username or link, no login or account
-- [ScrapingRabbit - Scrapper API](https://scrapingrabbit.com/free-tools/instagram-profile-viewer)
 
 # 4chan 
 
