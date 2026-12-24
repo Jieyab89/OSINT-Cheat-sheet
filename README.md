@@ -3589,6 +3589,7 @@ Build your sockpuppet account and proctect your privacy
 - [Tuta Mail](https://app.tuta.com/)
 - [simplelogin email](https://app.simplelogin.io/)
 - [zoho](https://www.zoho.com/id/)
+- [Donut Browser](https://donutbrowser.com/) Open source anti-detect browser (AGPL-3.0) for macOS, Windows and Linux. Each profile has its own fingerprint, cookies and proxy or VPN, so sock puppet accounts stay apart. No account, no telemetry, profiles stay on your disk.
 
 Build your own deepfake 
 
