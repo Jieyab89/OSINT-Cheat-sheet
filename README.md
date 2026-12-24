@@ -2807,6 +2807,7 @@ Scribd downloader
 - [Imjoy](https://ij.imjoy.io/)
 - [Image J github](https://github.com/imagej/ImageJ)
 - [imagemeasurement](https://imagemeasurement.online/image/view)
+- [SiliconAperture](https://kluter.github.io/SiliconAperture/) Measure an object's size or its distance from a single photo. Free, open source, photos are not uploaded
 - [powertoys Microsoft](https://learn.microsoft.com/en-us/windows/powertoys/screen-ruler)
 - [Apple Ruler](https://support.apple.com/id-id/102468)
 - [geohints](https://geohints.com/)
@@ -2990,6 +2991,7 @@ Scribd downloader
 - [Planet - satellite maps](https://www.planet.com/products/)
 - [OSM Finder](https://github.com/Xetnus/osm-finder)
 - [OSM Finder - Web based](https://osm-finder.netlify.app/)
+- [TracePoint](https://kluter.github.io/TracePoint/) Find where a photo was taken by matching landmarks in it to the map. Free, open source, photos are not uploaded
 - [Wayback Geospatial](https://livingatlas.arcgis.com/wayback)
 - [Twitter Geo](http://geosocialfootprint.com/)
 - [Insta Geo](https://github.com/bellingcat/instagram-location-search)
@@ -3716,6 +3718,7 @@ Browser Sandbox
 - [Overpass turbo](https://overpass-turbo.eu/#)
 - [Bellingcat Shadow Finder](https://github.com/bellingcat/ShadowFinder)
 - [Belinggcat Shadow Finder Hosted](https://colab.research.google.com/github/GalenReich/ShadowFinder/blob/main/ShadowFinderColab.ipynb#scrollTo=OBTVWE8tu2Pe)
+- [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) Browser port of Bellingcat's ShadowFinder, no Colab needed. Shows where in the world a shadow in a photo could have been cast. Free, open source, photos are not uploaded
 - [Moon Calc](https://www.mooncalc.org/)
 - [Coordinate Calc](https://www.maps.ie/coordinates.html)
 - [latlongdata calc](https://latlongdata.com/lat-long-converter/)
