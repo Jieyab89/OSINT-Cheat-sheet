@@ -6198,6 +6198,7 @@ Guide Journalist
 - [openai Verify OpenAI-generated content](https://openai.com/research/verify/)
 - [isthisaigenerated.app image detector](https://isthisaigenerated.app/site/ai-image-detector/) Free warning-only image checker: per-file AI signal with the file's own provenance context, plus a published measured recall and false-positive rate. No account needed. Reports a warning signal only, never proof of origin or authorship
 - [AI Image Detection](https://aiimagedetection.app/) Checks whether an image was likely AI-generated. Reads Content Credentials (C2PA) and metadata first, then runs a detection model, and answers Likely AI, Likely real, Can't tell or Edited with AI with a likelihood range and the reasons. Upload, paste or link an image; 3 free checks a day, no account needed
+- [Fileverity](https://fileverity.com/) Checks whether an image was AI-generated or edited (heat map of edited regions, reads C2PA Content Credentials), whether a voice recording is AI speech, and whether text in 7 languages was AI-written. One free text or image check a day without an account; 40 free credits after sign-up. Results are evidence for review, not proof
 
 # OSINT Similarity (Plagiarism)
 
