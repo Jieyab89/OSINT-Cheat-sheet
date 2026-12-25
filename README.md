@@ -796,6 +796,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [trendmicro](https://global.sitesafety.trendmicro.com/)
 - [ransom db](https://www.ransom-db.com/)
 - [ransomware live](https://www.ransomware.live/)
+- [CSN CyberSecurity News - live 24/7 cyber news on YouTube: breaches, ransomware claims, outages, CVEs and CISA alerts](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 - [valhalla](https://valhalla.nextron-systems.com/)
 - [Alien Vault](https://otx.alienvault.com)
 - [Censys](https://censys.io)
