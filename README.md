@@ -506,6 +506,7 @@ Guide Github search code by Jieyab89 : https://github.com/Jieyab89/OSINT-Cheat-s
 - [socialscan](https://pypi.org/project/socialscan/)
 - [drone emprit](https://pers.droneemprit.id/)
 - [brandmentions](https://brandmentions.com/)
+- [China Hot List Archive](https://silklinedata.com/hot-search) Daily archive of the Weibo, Douyin, Zhihu, Bilibili and Kuaishou hot lists with English titles, from 14 December 2026. Free, no sign-up, CSV download.
 
 # Social Media Management and Content Discovery
 
