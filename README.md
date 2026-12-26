@@ -306,6 +306,7 @@ Automated tool by David Bombal
 - [worldpopulationreview dataset information POI and other around world](https://worldpopulationreview.com/)
 - [zenodo all collection datasset](https://zenodo.org/)
 - [deepdarkCTI many information dataset for hunting cyber threat](https://github.com/fastfire/deepdarkCTI)
+- [Vetter - Bad IP Dataset](https://vetter.sh/) IP lookup and hourly blocklists of addresses caught attacking the publisher's infrastructure and decoy database
 
 # Forums & Sites
 
