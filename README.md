@@ -306,6 +306,7 @@ Automated tool by David Bombal
 - [worldpopulationreview dataset information POI and other around world](https://worldpopulationreview.com/)
 - [zenodo all collection datasset](https://zenodo.org/)
 - [deepdarkCTI many information dataset for hunting cyber threat](https://github.com/fastfire/deepdarkCTI)
+- [Vetter - Bad IP Dataset](https://vetter.sh/) IP lookup and hourly blocklists of addresses caught attacking the publisher's infrastructure and decoy database
 
 # Forums & Sites
 
@@ -997,6 +998,7 @@ There is a resouces to investigae malicious link and bypass url shortlink
 - [unwiredlabs](https://unwiredlabs.com/products) Dataset about IP around world 
 - [IPASIS](https://ipasis.com/) Real-time bot detection and fraud prevention API. Returns risk score (0-100), VPN/proxy/Tor/residential proxy flags, IP reputation, email validation (disposable/free/domain age), and fraud signals — all from a single API call with IP + email input. Sub-20ms response. Free tier: 100 req/day
 - [Whatoblock](https://whatoblock.com/) IP lookup against honeypot data scanners, botnet C2 servers, proxies and Tor exit nodes. Free tier available
+- [Vetter](https://vetter.sh/) IP lookup and hourly blocklists of addresses caught attacking the publisher's infrastructure and decoy sensors. Free tier available
 
 # Wireless Network
 
