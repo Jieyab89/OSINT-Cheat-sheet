@@ -1468,6 +1468,7 @@ Malware Database Archive
 - [cabalbreach HIBP check](https://osintcabal.org/livecenter/cabalbreach-chiasmodon.html)
 - [mega](https://mega.io/) Need to dorking and knowing the contexts
 - [gosearch](https://github.com/ibnaleem/gosearch)
+- [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) Free infostealer exposure check for emails, usernames, domains and IPs, no account needed; also a free API
 
 # Crack Jurnals
 
