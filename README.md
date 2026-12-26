@@ -1625,6 +1625,7 @@ You can also use Google dork to search blogger profile
 - [OJK ID](https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/direktori-iknb/Default.aspx)
 - [lpse lkpp ID](https://lpse.lkpp.go.id/eproc4) Tips you can search by province, institution or regency (subdomain)  
 - [companieshouse ID](https://companieshouse.id/)
+- [Tianyancha Company Scraper](https://apify.com/getascraper/tianyancha-company-scraper) Chinese company records from Tianyancha by name, credit code or link: legal representative, capital, status, shareholders, investments and executives. Apify free plan includes monthly credit, so it can be tested without payment
 - [Fintech ID](https://fintech.id/id/member)
 - [Website informer](https://website.informer.com/)
 - [contactout](https://contactout.com/)
