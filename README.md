@@ -2568,6 +2568,7 @@ Search channel, username, bot and anymore
 - [Telegram viewer](https://xn--r1a.website/#)
 - [Maltego Telegram](https://github.com/vognik/maltego-telegram)
 - [Telegago](https://cse.google.com/cse?cx=006368593537057042503:efxu7xprihg#gsc.tab=0)
+- [ChanTrace](https://chantrace.com/) Read a public channel without an account, check missing post numbers (deleted or hidden), RSS feed and CSV/JSON export
 - [Telegram search CSE](https://cse.google.com/cse?cx=004805129374225513871:p8lhfo0g3hg&q=)
 - [TelegramDB](http://www.telegramdb.org/)
 - [Telegram Database: channels, groups and users](https://t.me/s/privatelinks)
