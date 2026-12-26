@@ -583,6 +583,7 @@ Notes this is for surface web or clearnet site
 - [dnslytics](https://dnslytics.com/)
 - [Better Whois](http://www.betterwhois.com)
 - [ican whois](https://lookup.icann.org/en)
+- [Upwatchly WHOIS Lookup](https://upwatchly.com/tools/whois-lookup/) Look up a domain’s registrar, expiration date and status codes without signing in.
 - [whoishistory osint](https://osint.sh/whoishistory/)
 - [bigdomaindata](https://www.bigdomaindata.com/)
 - [DNS History](http://dnshistory.org)
