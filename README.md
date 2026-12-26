@@ -595,6 +595,7 @@ Notes this is for surface web or clearnet site
 - [Testssl](https://testssl.sh/)
 - [Nmap](https://nmap.org/)
 - [builtwith](https://builtwith.com/)
+- [vuetelemetry website stack detector](https://vuetelemetry.com/articles/what-is-a-website-built-with) Free lookup of a site's framework, CMS, CDN, hosting and server from its HTML and response headers, no signup
 - [VirusTotal](https://www.virustotal.com/gui/)
 - [virustotal mcp](https://github.com/BurtTheCoder/mcp-virustotal)
 - [Nessus](https://www.tenable.com/products/nessus)
