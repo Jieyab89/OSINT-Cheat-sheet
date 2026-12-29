@@ -2047,6 +2047,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [Steam OSINT tool](https://github.com/matiash26/Steam-OSINT-TOOL)
 - [exportcomments](https://exportcomments.com/)
 - [steamcharts](https://steamcharts.com/)
+- [SteamVaults profile trust check](https://steamvaults.org/tools/steam-profile-trust-check) Paste a SteamID64, profile link or trade link to see ban flags, account creation date, level and privacy, and whether the ID is in SteamRep's 2024 archive of banned and caution profiles
 
 # Slack 
 
