@@ -6244,6 +6244,7 @@ Text Analyzer
 - [decopy](https://decopy.ai/)
 - [turnitindetector](https://www.turnitindetector.ai/)
 - [paraphraser](https://www.paraphraser.io/)
+- [PaperTape](https://papertape.org) Browser-local PDF editor, exact-KB compressor, plagiarism checker, and EXIF/C2PA metadata remover with zero server uploads and no login.
 
 Audio Analyzer 
 
