@@ -660,6 +660,7 @@ Notes this is for surface web or clearnet site
 - [domaintools Whois History](https://research.domaintools.com/research/whois-history/)
 - [whoisxmlapi Whois History](https://whois-history.whoisxmlapi.com/)
 - [iqwhois Whois History](https://iqwhois.com/whois-domain-history)
+- [DomainKits](https://domainkits.com/) Domain intelligence platform: newly registered domains from the last 60 days, reverse nameserver lookup and subdomain lookup
 - [fofa](https://en.fofa.info/)
 - [nerdydata](https://www.nerdydata.com/reports/new)
 - [urlquery](https://urlquery.net/)
