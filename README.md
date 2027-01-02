@@ -2209,6 +2209,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [MonetizationKit](https://monetizationkit.com/) Check if a YouTube channel is in the Partner Program from public signals (Join button, merch shelf, ads on recent videos, subscriber tier), each shown next to the verdict. Free, no account
 - [AlphaOSINT YouTube Transcripts API](https://alphaosint.com/sources/youtube-transcripts-api/) Unofficial API that pulls timestamped transcripts for a batch of YouTube videos or Shorts at once, with video metadata, as JSON; also works as a remote MCP tool. Paid per transcript
 - [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) Top comments of a video with author, date, likes and reply count from a video link, no account
+- [Forge Data YouTube Comments Scraper](https://apify.com/forge-data/youtube-comments-scraper) Exports comments and replies from public YouTube videos, playlists and channels to JSON, CSV or Excel, with keyword and date filters and monitoring for only new comments. Forge Data is the maker. Paid per result; Apify account required.
 
 # Mastodon 
 
