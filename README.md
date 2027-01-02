@@ -2140,6 +2140,7 @@ Note is for investigator like search scandal (Adult), deepfake porn or blackmail
 - [IGDetective](https://www.igdetective.com) Track public Instagram accounts without login — recent follows/unfollows in chronological order, top interactions, and anonymous story viewing
 - [IGDataHub](https://igdatahub.com/creators/) Free report pages and side-by-side compare for tracked public Instagram accounts: follower history chart, engagement rate, top posts and hashtags, no login. Looking up any other public profile (followers, following, latest post) asks for an email first
 - [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) Followers, following, bio, bio links and verified status of a public profile from a username or link, no login or account
+- [igexport anon IG stories viewer](https://igexport.com/)
 
 # Threads
 
@@ -3563,9 +3564,10 @@ Build your sockpuppet account and proctect your privacy
 - [Temp Mail 5](https://www.mailinator.com/)
 - [Temp Mail 6](https://tempmail.so/)
 - [Temp Mail 7](https://tempmailto.online/)
-- [Temp Mail 8 w custom](https://emailfake.com/)
-- [Temp Mail 9 w custom](https://tempmailg.com/)
-- [Temp Mail 10 w custom](https://sengare.art/)
+- [Temp Mail 8](https://temp-mail.in/)
+- [Temp Mail 9 w custom](https://emailfake.com/)
+- [Temp Mail 10 w custom](https://tempmailg.com/)
+- [Temp Mail 11 w custom](https://sengare.art/)
 - [Temp email gmail](https://www.emailnator.com/mailbox)
 - [Temp email gmail 2](https://smailpro.com/temporary-email)
 - [Temp email gmail 3](https://boomlify.com/en/gmail-temp-mail)
