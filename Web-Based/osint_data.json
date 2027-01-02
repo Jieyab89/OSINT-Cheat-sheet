@@ -601,6 +601,10 @@
             {
                 "name": "deepdarkCTI many information dataset for hunting cyber threat",
                 "url": "https://github.com/fastfire/deepdarkCTI"
+            },
+            {
+                "name": "Vetter - Bad IP Dataset",
+                "url": "https://vetter.sh/"
             }
         ]
     },
@@ -1878,6 +1882,18 @@
             {
                 "name": "PendingDelete.net",
                 "url": "https://pendingdelete.net/"
+            },
+            {
+                "name": "12happy DNS Propagation Checker",
+                "url": "https://www.12hpy.com/tools/dns-propagation-checker"
+            },
+            {
+                "name": "Upwatchly WHOIS Lookup",
+                "url": "https://upwatchly.com/tools/whois-lookup/"
+            },
+            {
+                "name": "DomainKits",
+                "url": "https://domainkits.com/"
             }
         ]
     },
@@ -2103,6 +2119,14 @@
             {
                 "name": "Peekray",
                 "url": "https://peekray.com/"
+            },
+            {
+                "name": "Scanify",
+                "url": "https://scanify.to/"
+            },
+            {
+                "name": "OpenBait Typosquat Check",
+                "url": "https://openbait.com/tools/typosquat-check"
             }
         ]
     },
@@ -2951,6 +2975,14 @@
             {
                 "name": "IPASIS",
                 "url": "https://ipasis.com/"
+            },
+            {
+                "name": "Whatoblock",
+                "url": "https://whatoblock.com/"
+            },
+            {
+                "name": "Vetter",
+                "url": "https://vetter.sh/"
             }
         ]
     },
@@ -3529,6 +3561,10 @@
             {
                 "name": "IoC search by SOCradar",
                 "url": "https://ioc.socradar.io/"
+            },
+            {
+                "name": "Max Intel IOC Extractor - pull IPs, domains, URLs, hashes and CVEs out of a report, refang them and export STIX 2.1",
+                "url": "https://maxintel.org/ioc-extractor.html"
             }
         ]
     },
@@ -4590,6 +4626,18 @@
             {
                 "name": "mega",
                 "url": "https://mega.io/"
+            },
+            {
+                "name": "gosearch",
+                "url": "https://github.com/ibnaleem/gosearch"
+            },
+            {
+                "name": "VantaPrism Cybercrime Intelligence",
+                "url": "https://vantaprism.io/threat-report"
+            },
+            {
+                "name": "BreachDetect domain breach check",
+                "url": "https://breachdetect.net/domain-breach-check"
             }
         ]
     },
@@ -5265,6 +5313,10 @@
             {
                 "name": "TenderTracker UK",
                 "url": "https://tendertracker.co.uk/"
+            },
+            {
+                "name": "Tianyancha Company Scraper",
+                "url": "https://apify.com/getascraper/tianyancha-company-scraper"
             }
         ]
     },
@@ -5920,6 +5972,10 @@
             {
                 "name": "Holehe live tool",
                 "url": "https://holehe.org/"
+            },
+            {
+                "name": "WhoseNo",
+                "url": "https://www.whoseno.com/"
             }
         ]
     },
@@ -6094,6 +6150,10 @@
             {
                 "name": "Consensus OSINT",
                 "url": "https://github.com/OSINT-Experts-Society/Consensus-OSINT"
+            },
+            {
+                "name": "gosearch",
+                "url": "https://github.com/ibnaleem/gosearch"
             }
         ]
     },
@@ -6216,6 +6276,10 @@
             {
                 "name": "MonetizationKit",
                 "url": "https://monetizationkit.com/facebook-monetization-checker/"
+            },
+            {
+                "name": "GetYouTubeTranscript",
+                "url": "https://getyoutubetranscript.com/"
             }
         ]
     },
@@ -6245,6 +6309,10 @@
             {
                 "name": "sotugas onlyfans search username",
                 "url": "https://sotugas.com/onlyfans/"
+            },
+            {
+                "name": "The Only Searcher",
+                "url": "https://www.theonlysearcher.com/"
             }
         ]
     },
@@ -6503,6 +6571,10 @@
             {
                 "name": "steamcharts",
                 "url": "https://steamcharts.com/"
+            },
+            {
+                "name": "SteamVaults profile trust check",
+                "url": "https://steamvaults.org/tools/steam-profile-trust-check"
             }
         ]
     },
@@ -6810,6 +6882,14 @@
             {
                 "name": "IGDataHub",
                 "url": "https://igdatahub.com/creators/"
+            },
+            {
+                "name": "ScrapingRabbit Instagram Profile Viewer",
+                "url": "https://scrapingrabbit.com/free-tools/instagram-profile-viewer"
+            },
+            {
+                "name": "igexport anon IG stories viewer",
+                "url": "https://igexport.com/"
             }
         ]
     },
@@ -7039,6 +7119,14 @@
             {
                 "name": "MonetizationKit",
                 "url": "https://monetizationkit.com/"
+            },
+            {
+                "name": "AlphaOSINT YouTube Transcripts API",
+                "url": "https://alphaosint.com/sources/youtube-transcripts-api/"
+            },
+            {
+                "name": "ScrapingRabbit YouTube Comment Extractor",
+                "url": "https://scrapingrabbit.com/free-tools/youtube-comment-extractor"
             }
         ]
     },
@@ -7431,6 +7519,10 @@
             {
                 "name": "LurkAPI LinkedIn Profile Viewer",
                 "url": "https://lurkapi.com/free-tools/linkedin-profile-viewer"
+            },
+            {
+                "name": "AlphaOSINT LinkedIn People Search API",
+                "url": "https://alphaosint.com/sources/linkedin-people-search-api/"
             }
         ]
     },
@@ -7508,6 +7600,26 @@
             {
                 "name": "TKMetrics",
                 "url": "https://tkmetrics.com/creators/"
+            },
+            {
+                "name": "Unduhku TikTok downloader",
+                "url": "https://unduhku.com/"
+            },
+            {
+                "name": "Savoclip",
+                "url": "https://savoclip.com/tiktok-downloader"
+            },
+            {
+                "name": "ScrapingRabbit TikTok Profile Viewer",
+                "url": "https://scrapingrabbit.com/free-tools/tiktok-profile-viewer"
+            },
+            {
+                "name": "TikTokVDL - Downloader",
+                "url": "https://tiktokvdl.com/"
+            },
+            {
+                "name": "DataForTok",
+                "url": "https://datafortok.com/"
             }
         ]
     },
@@ -8029,6 +8141,18 @@
             {
                 "name": "holehe live tool",
                 "url": "https://holehe.org/"
+            },
+            {
+                "name": "OSINT.SX",
+                "url": "https://osint.sx/email-lookup"
+            },
+            {
+                "name": "gosearch",
+                "url": "https://github.com/ibnaleem/gosearch"
+            },
+            {
+                "name": "MailVeri - email checker validate",
+                "url": "https://mailveri.com/"
             }
         ]
     },
@@ -8213,6 +8337,10 @@
             {
                 "name": "securitytrails",
                 "url": "https://securitytrails.com/"
+            },
+            {
+                "name": "PRISM",
+                "url": "https://github.com/NovaCode37/Prism-platform"
             }
         ]
     },
@@ -8632,6 +8760,10 @@
             {
                 "name": "Scrib Downloader 3",
                 "url": "https://scribdownloader.com/"
+            },
+            {
+                "name": "The Octopus Files",
+                "url": "https://mcp.theoctopusfiles.com/preview"
             }
         ]
     },
@@ -8693,6 +8825,14 @@
             {
                 "name": "LurkAPI",
                 "url": "https://lurkapi.com"
+            },
+            {
+                "name": "Social Fetch",
+                "url": "https://www.socialfetch.dev"
+            },
+            {
+                "name": "Groundsocial",
+                "url": "https://groundsocial.dev"
             }
         ]
     },
@@ -8946,6 +9086,10 @@
             {
                 "name": "Reverse Image Search Anywhere",
                 "url": "https://reverseimage.app/"
+            },
+            {
+                "name": "Face2social",
+                "url": "https://face2social.com/"
             }
         ]
     },
@@ -9199,6 +9343,14 @@
             {
                 "name": "smartdeblur",
                 "url": "http://smartdeblur.net/"
+            },
+            {
+                "name": "WhereMatch",
+                "url": "https://wherematch.com/"
+            },
+            {
+                "name": "SiliconAperture",
+                "url": "https://kluter.github.io/SiliconAperture/"
             }
         ]
     },
@@ -10422,6 +10574,22 @@
             {
                 "name": "Meet Travelers Nearby - Nomax IOS",
                 "url": "https://apps.apple.com/us/app/meet-travelers-nearby-nomax/id6757600229"
+            },
+            {
+                "name": "TracePoint",
+                "url": "https://kluter.github.io/TracePoint/"
+            },
+            {
+                "name": "monitor the situation live world news map",
+                "url": "https://monitor-the-situation.com/"
+            },
+            {
+                "name": "WARNPOINT live war map and global conflict tracker",
+                "url": "https://warnpoint.com/map"
+            },
+            {
+                "name": "2gis",
+                "url": "https://2gis.ae/"
             }
         ]
     },
@@ -11016,6 +11184,10 @@
             {
                 "name": "Iris",
                 "url": "https://iriscan.app/"
+            },
+            {
+                "name": "XMRList AML Check",
+                "url": "https://xmrlist.com/tools/aml-check"
             }
         ]
     },
@@ -11177,6 +11349,10 @@
             {
                 "name": "Awesome guide blockhain analysis",
                 "url": "https://github.com/aaarghhh/awesome_osint_blockchain_analysis"
+            },
+            {
+                "name": "ExchangeTrace",
+                "url": "https://exchangetrace.com/"
             }
         ]
     },
@@ -11997,6 +12173,18 @@
             {
                 "name": "Temp email gmail 7",
                 "url": "https://dispose.lol/"
+            },
+            {
+                "name": "Temp Mail 8",
+                "url": "https://temp-mail.in/"
+            },
+            {
+                "name": "Temp Mail 11 w custom",
+                "url": "https://sengare.art/"
+            },
+            {
+                "name": "Temp email gmail 8",
+                "url": "https://temp.tf/"
             }
         ]
     },
@@ -12283,6 +12471,10 @@
             {
                 "name": "Meet Travelers Nearby - Nomax IOS",
                 "url": "https://apps.apple.com/us/app/meet-travelers-nearby-nomax/id6757600229"
+            },
+            {
+                "name": "ShadowFinder Web",
+                "url": "https://kluter.github.io/ShadowFinder-Web/"
             }
         ]
     },
@@ -15692,6 +15884,10 @@
             {
                 "name": "Best OSINT AI Prompts",
                 "url": "https://docsbot.ai/prompts/tags?tag=OSINT"
+            },
+            {
+                "name": "Felo AI - Generate Adult Content",
+                "url": "https://felo.ai/en/agents/adult-ai-image-generator-free-2YaHxtqp57PwNz59RG6Hsv"
             }
         ]
     },
@@ -17743,6 +17939,10 @@
             {
                 "name": "netlas",
                 "url": "https://app.netlas.io/host/"
+            },
+            {
+                "name": "IPGeolocation.io",
+                "url": "https://ipgeolocation.io/"
             }
         ]
     },
@@ -18575,6 +18775,10 @@
             {
                 "name": "jojapi like rapid api",
                 "url": "https://jojapi.com/"
+            },
+            {
+                "name": "NetAPI",
+                "url": "https://netapi.com/help/api/"
             }
         ]
     },
@@ -19667,6 +19871,10 @@
             {
                 "name": "ESA oceandatalab",
                 "url": "https://ovl.oceandatalab.com/"
+            },
+            {
+                "name": "sawitzerland ID",
+                "url": "https://sawitzerland.id/#peta"
             }
         ]
     },
@@ -20217,6 +20425,10 @@
             {
                 "name": "TikTokApi",
                 "url": "https://pypi.org/project/TikTokApi/"
+            },
+            {
+                "name": "Piloterr",
+                "url": "https://www.piloterr.com"
             }
         ]
     },
@@ -20793,6 +21005,18 @@
             {
                 "name": "isthisaigenerated.app image detector",
                 "url": "https://isthisaigenerated.app/site/ai-image-detector/"
+            },
+            {
+                "name": "AssetFeed AI Detector",
+                "url": "https://assetfeed.com/ai-content-detector"
+            },
+            {
+                "name": "AI Image Detection",
+                "url": "https://aiimagedetection.app/"
+            },
+            {
+                "name": "Fileverity",
+                "url": "https://fileverity.com/"
             }
         ]
     },
@@ -21054,6 +21278,10 @@
             {
                 "name": "socialblade similarity",
                 "url": "https://socialblade.com/"
+            },
+            {
+                "name": "ScrapingRabbit - Similar Site API",
+                "url": "https://scrapingrabbit.com/free-tools/instagram-profile-viewer"
             }
         ]
     },
@@ -22107,6 +22335,10 @@
             {
                 "name": "OSINT of India",
                 "url": "https://unishka.substack.com/p/osint-of-india"
+            },
+            {
+                "name": "Savoclip",
+                "url": "https://savoclip.com/tiktok-downloader"
             }
         ]
     },
@@ -22145,6 +22377,14 @@
             {
                 "name": "LurkAPI Snapchat Story Viewer",
                 "url": "https://lurkapi.com/free-tools/snapchat-story-viewer"
+            },
+            {
+                "name": "Social Fetch",
+                "url": "https://www.socialfetch.dev"
+            },
+            {
+                "name": "Facebook Ad Library Scraper",
+                "url": "https://apify.com/getascraper/facebook-ad-library-scraper"
             }
         ]
     },
